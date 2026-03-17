@@ -246,8 +246,15 @@ results/<model>/<run_name>/
 ---
 
 ## Citation
-
-If you find this work useful for your research, please cite our paper (BibTeX will be available upon publication).
+If you find this work useful, please cite:
+```bibtex
+@article{tang2026viddos,
+  title={VidDoS: Universal Denial-of-Service Attack on Video-based Large Language Models},
+  author={Tang, Duoxun and Dai, Dasen and Wang, Jiyao and Yang, Xiao and Wang, Jianyu and Cai, Siqi},
+  journal={arXiv preprint arXiv:2603.01454},
+  year={2026}
+}
+```
 
 ---
 
